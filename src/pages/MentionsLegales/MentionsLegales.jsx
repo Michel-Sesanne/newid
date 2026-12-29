@@ -100,7 +100,7 @@ export default function MentionsLegales() {
           <p>
             Assurance de responsabilité décennale obligatoire, souscrite auprès
             du Siège Social April Partenaires 15 rue Jules Ferry BP 60307 -
-            35303 - Fougères, n°:23034644930.
+            35303 - Fougères, n°:26076857208.
           </p>
         </section>
       </div>
